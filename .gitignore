@@ -1,6 +1,11 @@
 .DS_Store
 .obsidian/workspace*
 .obsidian/cache
+.obsidian/plugins/**/data.json
+**/.obsidian/workspace*
+**/.obsidian/cache/
+**/.obsidian/plugins/**/data.json
+.trash/
 *.pyc
 __pycache__/
 .venv/
