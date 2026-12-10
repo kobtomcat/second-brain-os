@@ -7,6 +7,16 @@ your time.
 **Read it on the web:** [secondbrainos.dev](https://secondbrainos.dev/) puts
 every page, term and tool from this repo on one interactive map.
 
+## สมองที่สองของคุณกบ
+
+โฟลเดอร์ [`vault/`](vault/README.md) เป็นสมุดโน้ตงานวิจัยเศรษฐกิจการเกษตรของ Kob (คุณกบ) ที่สำนักงานเศรษฐกิจการเกษตร บอทเขียนโน้ต Markdown ลง GitHub แล้วคอมพิวเตอร์กับ iPad ดึงกลับเข้า Obsidian ด้วยปลั๊กอิน Obsidian Git ไม่ใช้ Obsidian Sync แบบเสียเงิน แนวนี้มาจาก [บทความของ Techanit](https://x.com/Te_te_krub/status/2123760931557748881)
+
+คอร์สและคู่มือภาษาอังกฤษด้านล่างคงไว้ตามต้นฉบับ
+
+- แผนที่โฟลเดอร์: [vault/README.md](vault/README.md)
+- วิธีติดตั้งบนเดสก์ท็อปและ iPad: [vault/_system/OBSIDIAN_GIT.md](vault/_system/OBSIDIAN_GIT.md)
+- กติกาสำหรับบอท: [vault/_system/BOT_RULES.md](vault/_system/BOT_RULES.md)
+
 ## Why this repo?
 
 AI engineering moves fast, and the useful parts are scattered across
@@ -23,6 +33,7 @@ where every entry has a reason to be here. Here you will find:
 
 ## Table of contents
 
+- [สมองที่สองของคุณกบ](#สมองที่สองของคุณกบ)
 - [Getting started](#getting-started)
 - [New this month](#new-this-month)
 - [Learn by level](#learn-by-level)
